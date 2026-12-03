@@ -30,15 +30,15 @@
   <screenshots>
     <screenshot type="default">
       <caption>Mark the pictures to keep; bursts of similar shots are grouped</caption>
-      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.2.0/data/screenshots/mosaic.png</image>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.3.0/data/screenshots/mosaic.png</image>
     </screenshot>
     <screenshot>
       <caption>Full view of a picture</caption>
-      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.2.0/data/screenshots/fullview.png</image>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.3.0/data/screenshots/fullview.png</image>
     </screenshot>
     <screenshot>
       <caption>Move the selected pictures to the gallery folder</caption>
-      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.2.0/data/screenshots/move.png</image>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/rg3/picsel/v0.3.0/data/screenshots/move.png</image>
     </screenshot>
   </screenshots>
 
@@ -60,6 +60,17 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.3.0" date="2026-12-03">
+      <description>
+        <ul>
+          <li>Picture names and details can be selected with the mouse and copied</li>
+          <li>A folder opened for the first time and sorted by date starts at its earliest picture</li>
+          <li>Similar pictures are grouped reliably, whatever the window size</li>
+          <li>Similar-picture groups are saved, so they appear as soon as a folder opens</li>
+          <li>Re-sorting no longer makes the mosaic flash</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.2.0" date="2026-11-24">
       <description>
         <ul>
